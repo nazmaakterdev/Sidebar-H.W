@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Side Bar</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+     <!-- * Header section start -->
+        <header>
+    <!-- *Primary Navigation -->
+    <nav class="primary-nav">
+        <div class="nav-container">
+           
+            <a href="#" class="logo"><img src="./assets/images/logo.png" alt=""></a>
+             <form class="search-container">
+        <select class="search-dropdown">
+            <option value="all">All Categories</option>
+            <option value="Laptop">Laptop</option>
+            <option value="Accesorries">Accesorries</option>
+            <option value="Camera">Camera</option>
+            <option value="Camera">Others</option>
+            
+        </select>
+
+        
+        <input type="text" class="search-input" placeholder:.........>
+ 
+        <button type="submit" class="search-btn">
+           <i class="bi bi-search"></i>
+        </button>
+    </form>
+              <div class="sidebarBtn">
+               <i class="bi bi-list"></i> 
+            </div>
+        </div>
+    </nav>
+    <!-- *Secondary Navigation -->
+    <nav class="secondary-nav">
+        <div class="nav-container">
+            <ul>
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">Hot Deals</a></li>
+            <li><a href="#">Categories</a></li>
+            <li> <a href="#">Laptops</a></li>
+             <li> <a href="#">Smartphones</a></li>
+             <li> <a href="#">Cameras</a></li>
+             <li> <a href="#">Accessories</a></li>
+              </ul>     
+        </div>
+    </nav>
+
+<div class="sidebar ">
+    <div class="sidebarCNT">
+        <div class="closeSidebar">
+            <i class="bi bi-x-lg closeSidebar" ></i>
+        </div>
+         <ul class="menu">
+            <li><a href="#"></a>Home</a></li>
+            <li><a href="#">Hot Deals</a></li>
+            <li><a href="#">Categories</a></li>
+            <li> <a href="#">Laptops</a></li>
+             <li> <a href="#">Smartphones</a></li>
+             <li> <a href="#">Cameras</a></li>
+             <li> <a href="#">Accessories</a></li>
+        </ul>
+    </div>
+</div>
+        </header>
+        <!-- * Header section end -->
+    
+        <!-- * main section start -->
+        <main>
+        <!-- *Product image section start -->
+       <section id="imageBanner">
+        <div class="container">
+            <div class="row">
+                <div class="laptop">
+                <img src="./assets/images/Laptop .png" alt="Laptop ">
+                <h2 class="heading">Laptop Collection</h2>
+                </div>
+                <div class="accesories">
+                <img src="./assets/images/Accesories.png" alt="Accesories">
+                <h2 class="heading">Accesories Collection</h2>
+                </div>
+                <div class="camera ">
+                <img src="./assets/images/Camer.png" alt="Camera">
+                <h2 class="heading">Camera Collection</h2>
+                </div>
+
+            </div>
+        </div>
+       </section>
+       <!-- *Product image section end -->
+        <!-- *New Product section start -->
+         <section id="newProduct">
+            <div class="container">
+                <div class="row">
+                    <h2>New Products</h2>
+                    <nav class="secondary-nav">
+        <div class="nav">
+            <ul>
+            <li> <a href="#"class="active">Laptops</a></li>
+             <li> <a href="#">Smartphones</a></li>
+             <li> <a href="#">Cameras</a></li>
+             <li> <a href="#">Accessories</a></li>
+             
+              </ul>     
+        </div>
+    </nav>
+           </div>
+               
+<h1>🛒 Product Cart Carousel</h1>
+ 
+<div class="carousel-wrapper">
+  <div class="nav-row">
+    <span class="nav-title">Featured products</span>
+    <div class="nav-btns">
+      <button class="nav-btn" id="prevBtn" aria-label="Previous" disabled>
+        <i class="ti ti-chevron-left"></i>
+      </button>
+      <button class="nav-btn" id="nextBtn" aria-label="Next">
+        <i class="ti ti-chevron-right"></i>
+      </button>
+      
+    </div>
+  </div>
+
+  <div class="carousel-track-outer">
+    <div class="carousel-track" id="track"></div>
+  </div>
+ 
+  <div class="dots" id="dots"></div>
+</div>
+ 
+<div class="cart-summary" id="cartSummary">
+  <div class="cart-summary-left">
+    Cart: <strong id="summaryCount">0 items</strong>
+    &nbsp;|&nbsp;
+    Total: <strong id="summaryTotal">৳0</strong>
+  </div>
+  <button class="checkout-btn" onclick="alert('Proceeding to checkout!')">Checkout →</button>
+</div> 
+            </div>
+         </section>
+         <!-- *New Product section end -->
+
+
+          <!-- *hot deal this week section start -->
+           <div class="banner col-lg-6 col-12">
+  <!-- Left Product -->
+  <img class="img col-lg-6 col-12" src="./assets/images/Laptop .png" alt="Laptop" class="product-img">
+
+  <!-- Center Content -->
+  <div class="deal-content">
+    <div class="timer">
+      <div class="circle"> <span id="days">02</span><p>DAYS</p> </div>
+      <div class="circle"> <span id="hours">10</span><p>HOURS</p> </div>
+      <div class="circle"> <span id="mins">34</span><p>MINS</p> </div>
+      <div class="circle"> <span id="secs">60</span><p>SECS</p> </div>
+    </div>
+    
+    <h1>HOT DEAL THIS WEEK</h1>
+    <p>NEW COLLECTION UP TO 50% OFF</p>
+    <button class="shop-btn">SHOP NOW</button>
+  </div>
+
+  <!-- Right Product -->
+  <img class="img col-lg-6 col-12" src="./assets/images/headphone.png" alt="Headphones" class="product-img">
+</div>
+
+           
+           <!-- *hot deal this week section end -->
+        
+        </main>
+        <!-- * main section end -->
+        <!-- * footer section start -->
+            <footer class="site-footer">
+  <div class="container">
+    <!-- About Us -->
+    <div class="footer-col">
+      <h3>About Us</h3>
+      <p>Welcome to ELECTRO, your premier destination for high-quality electronics and home appliances in Chattogram and across Bangladesh.We are dedicated to offering 100% authentic devices at highly competitive prices</p>
+      <ul class="contact-info">
+        <li><i class="icon-location"></i> 1734 SK.Mujib Road</li>
+        <li><i class="icon-phone"></i> +880-03-95-51-84</li>
+        <li><i class="icon-email"></i> email@email.com</li>
+      </ul>
+    </div>
+
+    <!-- Categories -->
+    <div class="footer-col">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="#">Hot deals</a></li>
+        <li><a href="#">Laptops</a></li>
+        <li><a href="#">Smartphones</a></li>
+        <li><a href="#">Cameras</a></li>
+        <li><a href="#">Accessories</a></li>
+      </ul>
+    </div>
+
+    <!-- Information -->
+    <div class="footer-col">
+      <h3>Information</h3>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Orders and Returns</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+    </div>
+
+    <!-- Service -->
+    <div class="footer-col">
+      <h3>Service</h3>
+      <ul>
+        <li><a href="#">My Account</a></li>
+        <li><a href="#">View Cart</a></li>
+        <li><a href="#">Wishlist</a></li>
+        <li><a href="#">Track My Order</a></li>
+        <li><a href="#">Help</a></li>
+      </ul>
+    </div>
+  </div>
+  
+  <div class="footer-bottom">
+    <p>Copyright ©2026 All rights reserved | This template is made with ♡</p>
+  </div>
+</footer>
+        <!-- * footer section end -->
+   
+    
+    <script src="./assets/js/app.js"></script>
+</body>
+</html>
